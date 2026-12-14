@@ -12,7 +12,8 @@ For each seedling it:
 
 The project stops at reaching. Closing a gripper and lifting are future work.
 
-**Video:** https://pennstateoffice365-my.sharepoint.com/:f:/r/personal/fmr5336_psu_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Ffmr5336%5Fpsu%5Fedu%2FDocuments%2FCourses%2FFall%202026%2FME%20556%2FFinal%2FVideo&share=cgolL%5F6O8c3vTqa2AkZYT4AIEgUDNlNn3Hq8OYjSh%5FuprbdcKA · **Write-up:** `ME556_final_writeup.pdf`
+**Video:** [https://pennstateoffice365-my.sharepoint.com/:f:/r/personal/fmr5336_psu_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Ffmr5336%5Fpsu%5Fedu%2FDocuments%2FCourses%2FFall%202026%2FME%20556%2FFinal%2FVideo&share=cgolL%5F6O8c3vTqa2AkZYT4AIEgUDNlNn3Hq8OYjSh%5FuprbdcKA] · 
+**Write-up:** `ME556_final_writeup.pdf`
 
 ## The pipeline at a glance
 
