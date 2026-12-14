@@ -1,0 +1,9 @@
+# Jetson (ZED Box Mini, JetPack / Ubuntu 22.04, Python 3.10). Do NOT run "apt upgrade" on the Jetson.
+numpy
+opencv-python            # on the Jetson use the system OpenCV that came with JetPack
+matplotlib>=3.7          # pip install --user --upgrade matplotlib (fixes the numpy-2 / mpl_toolkits problems)
+ultralytics              # YOLOv8-pose (PyTorch for Jetson from NVIDIA's wheels)
+xarm-python-sdk          # UFACTORY xArm SDK (tested 1.18.4, firmware 2.8.0)
+# pyzed                  # comes with the ZED SDK installer (Stereolabs), not from pip
+# optional: reference kinematics check (laptop / Colab is fine)
+# roboticstoolbox-python

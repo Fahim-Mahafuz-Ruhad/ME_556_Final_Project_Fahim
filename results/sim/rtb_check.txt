@@ -1,0 +1,6 @@
+FK, 300 random joint sets: largest difference toolbox vs ours 4.55e-13 (mm / rotation entries)
+IK, 100 random tool-down poses over the table (same seed = look pose):
+  ours (body Jacobian, DLS): 100 solved, position error max 0.043 mm, time median 2.0 ms
+  toolbox ikine_LM:          100 solved, position error max 1.379 mm, time median 1.7 ms
+  same joint solution (max joint difference): median 0.039 deg, max 2.251 deg
+Simulated reach around a 150 mm box: RRT* path 4 waypoints, 11 joint waypoints, joint motion within 1.41 mm of the plan, min clearance 25.2 mm (toolbox FK of 150 interpolated joint sets)

@@ -1,0 +1,12 @@
+automatic run 1  (2026-12-13 22:45:39, stopped: no more seedlings)
+seedlings visited       4   (skipped 1)
+total time              59.5 s
+throughput              4.03 seedlings per minute
+cycle (detect -> back)    14.2 s mean  (14.0 - 14.4)
+detection                  0.0 s mean  (0.0 - 0.0)
+look pose -> stem          6.6 s mean  (6.5 - 6.7)
+
+  #2: X 304.3  Y -104.9  Z 4.3   cycle 14.4 s   conf 0.85
+  #3: X 297.3  Y -71.8  Z 1.8   cycle 14.2 s   conf 0.88
+  #4: X 320.1  Y -35.5  Z 2.9   cycle 14.1 s   conf 0.90
+  #5: X 315.1  Y -4.4  Z 4.0   cycle 14.0 s   conf 0.66

@@ -1,0 +1,5 @@
+30 scenes
+  straight line  collision-free  30/30  time median     0.0 ms  max     0.0 ms   length    342 mm   min clearance median  17.7 mm
+  A* grid        collision-free  30/30  time median   551.3 ms  max   722.0 ms   length    342 mm   min clearance median  17.7 mm
+  RRT*           collision-free  30/30  time median     0.6 ms  max     0.9 ms   length    342 mm   min clearance median  17.7 mm
+  own IK on the RRT* paths: 30/30 converted, joint-motion deviation max 1.48 mm, IK time median 17 ms per path

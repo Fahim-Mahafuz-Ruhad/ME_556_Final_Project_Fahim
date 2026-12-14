@@ -1,0 +1,23 @@
+1 runs, 5 attempted visits, 5 reached
+
+  20261213_225348: reached 5 of 5 visible (5 attempted)
+
+criterion                                             target   achieved                                                result
+seedlings detected and reached in one run            >= 90 %   100 % overall, worst run 100 %                          PASS
+collisions of tool or wrist camera                         0   0                                                       PASS
+path planning time per target                          < 1 s   median 2 ms, max 3 ms                                   PASS
+full reach cycle                                     <= 15 s   mean 14.2 s, max 14.3 s                                 PASS
+
+our FK vs controller at the look pose            median     0.11  max     0.11 mm   (n=5)
+our IK solutions through the controller's FK     median     0.16  max     0.28 mm   (n=5)
+our IK vs controller IK (max joint diff)         median     2.58  max     9.90 deg   (n=5)
+own IK time per path                             median   159.20  max   161.90 ms   (n=5)
+joint motion off the planned line                median     0.52  max     0.54 mm   (n=5)
+commanded vs reached joints                      median     0.00  max     0.00 deg   (n=5)
+reached pose vs our FK of the command            median     0.13  max     0.28 mm   (n=5)
+robot-reported reach error                       median     0.13  max     0.26 mm   (n=5)
+planned min clearance                            median    11.70  max    16.50 mm   (n=5)
+planned path length                              median   304.10  max   316.90 mm   (n=5)
+Kalman sigma at the visit                        median     1.45  max     1.49 mm   (n=5)
+look pose -> pre-grasp                           median     6.60  max     6.70 s   (n=5)
+straight line would have collided on 0 of 5 reached visits

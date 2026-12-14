@@ -1,0 +1,4 @@
+5 scenes
+  straight line  collision-free   0/5  time median     0.0 ms  max     0.0 ms   length    285 mm   min clearance median  -5.1 mm
+  A* grid        collision-free   4/5  time median   341.0 ms  max   488.9 ms   length    306 mm   min clearance median   6.4 mm
+  RRT*           collision-free   4/5  time median   261.4 ms  max   301.3 ms   length    306 mm   min clearance median   5.6 mm

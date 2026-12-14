@@ -1,0 +1,29 @@
+filter comparison - SIMULATED recording (60 s, 7 fps, 5 seedlings)
+420 frames, 5 seedlings, 60 s
+
+condition filter                      err mean    P95  XY P95  jitter  missed% false/min  breaks     ms
+clean     raw detection                   2.16   4.70    1.75    3.15     17.7       1.1    0.00   0.00
+clean     median (5) + 3-of-5 vote        1.06   2.25    0.91    0.57      4.4       0.0    0.00   0.27
+clean     moving avg (10) + vote          0.71   1.69    0.56    0.25      4.4       0.0    0.00   0.12
+clean     Kalman + Bayes                  0.39   0.77    0.44    0.12      0.0       0.0    0.00   0.14
+clean     particle + Bayes                0.40   0.77    0.46    0.12      0.0       0.0    0.00   0.41
+dropout   raw detection                   2.17   4.75    1.77    3.18     51.1       1.1    0.00   0.00
+dropout   median (5) + 3-of-5 vote        1.04   2.12    0.91    0.53     53.2       0.0    0.07   0.16
+dropout   moving avg (10) + vote          0.72   1.66    0.56    0.24     53.2       0.0    0.07   0.07
+dropout   Kalman + Bayes                  0.45   0.84    0.50    0.09      2.3       0.0    0.07   0.09
+dropout   particle + Bayes                0.46   0.86    0.51    0.10      2.3       0.0    0.07   0.30
+outliers  raw detection                   2.34   5.59    1.89    3.47     24.4     141.7    0.00   0.00
+outliers  median (5) + 3-of-5 vote        1.08   2.29    0.91    0.57     11.5       0.7    0.07   0.39
+outliers  moving avg (10) + vote          0.76   1.81    0.62    0.25     11.5       0.7    0.07   0.17
+outliers  Kalman + Bayes                  0.41   0.80    0.46    0.11      0.0       2.1    0.00   0.21
+outliers  particle + Bayes                0.42   0.80    0.46    0.12      0.0       2.1    0.00   0.65
+clutter   raw detection                   2.17   4.74    1.75    3.16     17.7     215.2    0.00   0.00
+clutter   median (5) + 3-of-5 vote        1.06   2.27    0.91    0.58      4.6       0.0    0.07   0.67
+clutter   moving avg (10) + vote          0.71   1.66    0.58    0.25      4.4       0.0    0.07   0.27
+clutter   Kalman + Bayes                  0.39   0.77    0.44    0.12      0.0       0.0    0.00   0.25
+clutter   particle + Bayes                0.40   0.78    0.46    0.12      0.0       0.0    0.00   0.71
+all       raw detection                   2.32   5.35    1.90    3.45     54.3     279.9    0.00   0.00
+all       median (5) + 3-of-5 vote        1.04   2.21    0.90    0.55     58.8       0.0    0.20   0.44
+all       moving avg (10) + vote          0.70   1.52    0.60    0.26     58.9       0.0    0.20   0.20
+all       Kalman + Bayes                  0.46   0.87    0.52    0.09      5.3       0.0    0.07   0.18
+all       particle + Bayes                0.47   0.89    0.52    0.10      5.3       0.0    0.07   0.55
